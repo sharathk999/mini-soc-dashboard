@@ -97,9 +97,13 @@ python -m streamlit run app.py
 
 ## Screenshots
 
-Add screenshots of the running dashboard to the `screenshots/` folder before
-publishing to GitHub. Useful captures include the incident overview, the
-detected-incidents table, and the incident-management workflow.
+### Dashboard overview
+
+![Mini SOC Dashboard overview](screenshots/dashboard-overview.png)
+
+### Incident management
+
+![Mini SOC Dashboard incident management](screenshots/incident-management.png)
 
 ## Interview talking points
 
